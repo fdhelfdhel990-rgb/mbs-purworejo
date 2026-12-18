@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPublicNewsArticles } from "./data/public-cms";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://mbs-purworejo.vercel.app";
+  const baseUrl = "https://www.mbs-purworejo.sch.id";
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [
