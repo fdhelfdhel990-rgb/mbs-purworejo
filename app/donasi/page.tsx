@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Donasi & Infaq — Pondok Pesantren Modern MBS Purworejo",
     description:
       "Salurkan infaq dan sedekah untuk pendidikan santri dan sarana Pondok Pesantren Modern MBS Purworejo.",
-    url: "https://mbs-purworejo.vercel.app/donasi",
+    url: "https://www.mbs-purworejo.sch.id/donasi",
     siteName: "Pondok Pesantren Modern MBS Purworejo",
     locale: "id_ID",
     type: "website",

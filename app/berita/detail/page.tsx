@@ -36,7 +36,7 @@ export async function generateMetadata({
   const canonicalUrl = `/berita/detail?id=${encodeURIComponent(article.id)}`;
   const imageUrl = article.image.startsWith("http")
     ? article.image
-    : `https://mbs-purworejo.vercel.app${article.image.startsWith("/") ? "" : "/"}${article.image}`;
+    : `https://www.mbs-purworejo.sch.id${article.image.startsWith("/") ? "" : "/"}${article.image}`;
 
   return {
     title,
@@ -47,7 +47,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${title} | MBS Purworejo`,
       description,
-      url: `https://mbs-purworejo.vercel.app${canonicalUrl}`,
+      url: `https://www.mbs-purworejo.sch.id${canonicalUrl}`,
       siteName: "Pondok Pesantren Modern MBS Purworejo",
       locale: "id_ID",
       type: "article",
@@ -82,7 +82,7 @@ export default async function BeritaDetailPage({
 
   const articleImageUrl = article.image.startsWith("http")
     ? article.image
-    : `https://mbs-purworejo.vercel.app${article.image.startsWith("/") ? "" : "/"}${article.image}`;
+    : `https://www.mbs-purworejo.sch.id${article.image.startsWith("/") ? "" : "/"}${article.image}`;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -97,7 +97,7 @@ export default async function BeritaDetailPage({
       name: "Pondok Pesantren Modern MBS Purworejo",
       logo: {
         "@type": "ImageObject",
-        url: "https://mbs-purworejo.vercel.app/images/icon.png",
+        url: "https://www.mbs-purworejo.sch.id/images/icon.png",
       },
     },
   };

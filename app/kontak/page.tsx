@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Kontak dan Kunjungan | MBS Purworejo",
     description:
       "Hubungi Pondok Pesantren Modern MBS Purworejo di Pituruh, Kabupaten Purworejo. Informasi pendaftaran santri baru, alamat lokasi, dan jadwal kunjungan silaturahmi.",
-    url: "https://mbs-purworejo.vercel.app/kontak",
+    url: "https://www.mbs-purworejo.sch.id/kontak",
     siteName: "Pondok Pesantren Modern MBS Purworejo",
     locale: "id_ID",
     type: "website",

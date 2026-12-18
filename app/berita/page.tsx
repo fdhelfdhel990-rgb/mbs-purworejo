@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Berita dan Kegiatan | MBS Purworejo",
     description:
       "Kabar terbaru, artikel pendidikan, liputan prestasi, dan agenda kegiatan santri Pondok Pesantren Modern MBS Purworejo.",
-    url: "https://mbs-purworejo.vercel.app/berita",
+    url: "https://www.mbs-purworejo.sch.id/berita",
     siteName: "Pondok Pesantren Modern MBS Purworejo",
     locale: "id_ID",
     type: "website",

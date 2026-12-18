@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "Pondok Pesantren Modern MBS Purworejo",
     description:
       "Website resmi Pondok Pesantren Modern MBS Purworejo. Informasi profil, pendidikan, kegiatan, berita, dan pendaftaran santri baru.",
-    url: "https://mbs-purworejo.vercel.app",
+    url: "https://www.mbs-purworejo.sch.id",
     siteName: "Pondok Pesantren Modern MBS Purworejo",
     locale: "id_ID",
     type: "website",

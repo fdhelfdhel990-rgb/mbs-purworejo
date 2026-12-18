@@ -14,7 +14,7 @@ const poppins = Poppins({
   display: "swap",
 });
 
-const siteUrl = "https://mbs-purworejo.vercel.app";
+const siteUrl = "https://www.mbs-purworejo.sch.id";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
